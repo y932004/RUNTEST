@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>驗證成功</title>
+</head>
+<body>
+  <h2>🎉 Email 已成功驗證！</h2>
+  <p>將在 <span id="sec">3</span> 秒後回到登入頁...</p>
+
+  <script>
+    let s = 3;
+    const timer = setInterval(() => {
+      s--;
+      document.getElementById("sec").textContent = s;
+      if (s === 0) {
+        clearInterval(timer);
+        window.location.href = "choose_auth.html";
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
